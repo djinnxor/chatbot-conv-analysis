@@ -1,0 +1,5 @@
+{
+  "winner": "gemma4:e4b",
+  "prompt": "v1",
+  "reason": "highest mean macro-F1 (0.497)"
+}

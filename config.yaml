@@ -1,0 +1,42 @@
+# Central configuration. Every script reads this file, so a run is fully described by it.
+
+paths:
+  raw_data: data/raw/converted_chat.xlsx
+  # Optional: original public labels (NebulaByte/E-Commerce_Customer_Support_Conversations).
+  # Used ONLY for model selection (dev) and evaluation (test), never as pipeline input.
+  labels: data/labels/nebulabyte_train.parquet
+  outputs: outputs
+
+seed: 42
+
+split:
+  dev_size: 60           # bake-off set (stratified by original issue_area); small to fit the time budget
+
+llm:
+  host: http://localhost:11434      # local Ollama server; nothing leaves the machine
+  model: gemma4:e4b                # production model; SET THIS after the bake-off (see outputs/bakeoff/decision.json)
+  candidates: [qwen3.5:4b, gemma4:e4b, qwen3.5:9b]   # fastest first; 9b optional if download is slow
+  max_full_run_hours: 1.5          # pre-registered speed gate: full run (997 conv) must fit the time budget
+  temperature: 0.0                  # deterministic decoding for reproducibility
+  seed: 42
+  num_ctx: 4096                     # longest conversation ~1.4k tokens + prompt ~0.9k + output 0.2k < 4k
+  max_retries: 3                    # retry on invalid JSON / transport errors
+  timeout_s: 300
+  workers: 4                        # parallel requests; requires OLLAMA_NUM_PARALLEL=4 (batching raises throughput)
+  think: false                      # disable "thinking" mode: classification needs no long reasoning
+
+embedding:
+  model: bge-m3                     # multilingual (incl. Mongolian), 1024-d, local via Ollama
+
+topics:
+  umap_neighbors: 15
+  umap_components: 5
+  min_cluster_size: 12
+  min_samples: 5
+  classify_method: embed   # embed = cluster membership + nearest centroid (no extra LLM calls); llm = enum-constrained LLM
+
+prompt_version: v1                 # prompts/analysis_v1.txt, prompts/analysis_v2.txt ...
+
+scoring:
+  # Composite = 100 * (w_q * Quality + w_o * Outcome + w_e * Efficiency); weights sum to 1.
+  weights: {quality: 0.5, outcome: 0.3, efficiency: 0.2}

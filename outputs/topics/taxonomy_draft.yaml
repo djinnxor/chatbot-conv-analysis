@@ -1,0 +1,609 @@
+main_topics:
+- name: Account Access Issues
+  description: Topics related to logging in, account security, and personal information management.
+  sub_topics:
+  - name: Account Reactivation Support
+    description: Customers are seeking assistance to reactivate an account, often to complete a purchase or resolve an issue.
+    cluster_ids:
+    - 2
+    size: 16
+    keywords:
+    - account
+    - reactivating
+    - deactivated
+    - deactivate
+    - assistance
+    - needs
+    examples:
+    - Customer needs assistance reactivating a deactivated product account.
+    - Customer needs assistance reactivating a deactivated account.
+    - Customer needs assistance reactivating a previously deactivated account.
+  - name: Account Email Change Request
+    description: Customers are requesting assistance or instructions on how to update the email address associated with their
+      account or order.
+    cluster_ids:
+    - 3
+    size: 27
+    keywords:
+    - email
+    - linked
+    - account
+    - change
+    - corporate
+    - address
+    examples:
+    - Customer needs to change the email ID linked to their account.
+    - Customer needs to change the email ID linked to their account.
+    - Customer wants to change the email address associated with their account.
+  - name: Account Access & Password Reset
+    description: Customers in this group are seeking help to gain access to their account, usually by resetting or changing
+      a forgotten or compromised password.
+    cluster_ids:
+    - 4
+    size: 17
+    keywords:
+    - password
+    - account
+    - assistance
+    - resetting
+    - needed
+    - needs
+    examples:
+    - Customer needs assistance changing their account password.
+    - Customer needs assistance changing their account password.
+    - Customer needs assistance changing their account password.
+  - name: Mobile Login Access Issues
+    description: Customers are unable to successfully log into the mobile application using their registered phone number
+      or account credentials.
+    cluster_ids:
+    - 6
+    size: 14
+    keywords:
+    - number
+    - mobile
+    - app
+    - log
+    - using
+    - phone
+    examples:
+    - Customer unable to log in using mobile number on mobile app.
+    - Customer cannot log into mobile app using registered phone number.
+    - Customer cannot log in to mobile app using registered mobile number.
+  - name: Account Verification Assistance
+    description: Customers are seeking help or instructions to verify their identity using email or mobile number to access
+      their account or place an order.
+    cluster_ids:
+    - 7
+    size: 12
+    keywords:
+    - mobile
+    - verifying
+    - number
+    - email
+    - assistance
+    - needs
+    examples:
+    - Customer needs assistance verifying account via email and mobile number.
+    - Customer needs assistance verifying mobile and email for an order.
+    - Customer needs assistance verifying mobile number and email for account login.
+  - name: Account Verification Assistance (2)
+    description: Customers are seeking instructions or clarification regarding the account verification process required to
+      log in or complete a purchase.
+    cluster_ids:
+    - 8
+    size: 18
+    keywords:
+    - account
+    - verification
+    - purchase
+    - needs
+    - required
+    - logging
+    examples:
+    - Customer needs assistance with account login verification for a purchase.
+    - Customer needs assistance completing account verification to purchase an item.
+    - Customer needs guidance on account verification process for login.
+  - name: Login Verification Issues
+    description: Customers are unable to access their accounts due to problems with receiving or exceeding verification code
+      limits.
+    cluster_ids:
+    - 10
+    size: 21
+    keywords:
+    - verification
+    - code
+    - log
+    - limit
+    - attempt
+    - error
+    examples:
+    - Customer unable to log in due to verification code attempts.
+    - Customer unable to log in due to verification code attempts.
+    - Customer cannot log in due to verification code error.
+  - name: OTP Delivery Failure
+    description: Customers are unable to receive One-Time Passwords required to complete online purchases or verifications.
+    cluster_ids:
+    - 11
+    size: 16
+    keywords:
+    - otp
+    - purchase
+    - complete
+    - verification
+    - gateway
+    - needed
+    examples:
+    - Customer unable to receive OTP for online purchase verification.
+    - Customer could not receive OTP for order and needed verification assistance.
+    - Customer could not receive OTP for order and needed verification assistance.
+- name: Order Fulfillment Status
+  description: Inquiries concerning the progress, delivery, and logistics of placed orders.
+  sub_topics:
+  - name: Item Availability Or Shipping Issues
+    description: Customers are unable to purchase specific items due to location restrictions or shipping limitations.
+    cluster_ids:
+    - 13
+    size: 19
+    keywords:
+    - location
+    - specific
+    - unavailability
+    - shipping
+    - reward
+    - restrictions
+    examples:
+    - Customer cannot order a specific item for shipping to their location.
+    - Customer cannot order a specific refrigerator due to location unavailability.
+    - Customer cannot order a refrigerator due to shipping restrictions to their location.
+  - name: Delivery Charge Inquiry
+    description: Customers are questioning the cost, speed, or eligibility of shipping fees for their orders.
+    cluster_ids:
+    - 14
+    size: 30
+    keywords:
+    - charges
+    - questioned
+    - delivery
+    - free
+    - charge
+    - inquired
+    examples:
+    - Customer inquired about delivery charges for a specific product.
+    - Customer inquired about delivery charges and shipping speeds for an item.
+    - Customer questions an unexpected delivery fee on a recent purchase.
+  - name: Order Shipping Status Inquiry
+    description: Customers in this group are seeking updates regarding the current location, tracking, or expected delivery
+      date of their placed orders.
+    cluster_ids:
+    - 15
+    size: 60
+    keywords:
+    - status
+    - inquired
+    - confirm
+    - shipping
+    - stock
+    - tracking
+    examples:
+    - Customer inquired about the confirmation and shipping status of an order.
+    - Customer inquired about the shipping status and tracking for an order.
+    - Customer inquired about the shipping status and tracking for an order.
+  - name: Order Cancellation Requests
+    description: Customers in this group are seeking to cancel existing or pending orders for various reasons.
+    cluster_ids:
+    - 16
+    size: 23
+    keywords:
+    - cancel
+    - placed
+    - recently
+    - deal
+    - better
+    - because
+    examples:
+    - Customer wants to cancel an order that has already been shipped.
+    - Customer wants to cancel a recently placed order for a dishwasher.
+    - Customer wants to cancel an order because of a lower price elsewhere.
+  - name: Expedited Shipping Options Inquiry
+    description: Customers in this group are asking about or requesting faster delivery methods for their current or past
+      orders.
+    cluster_ids:
+    - 17
+    size: 20
+    keywords:
+    - options
+    - faster
+    - delivery
+    - expedited
+    - shipping
+    - inquires
+    examples:
+    - Customer inquires about faster delivery options for an item.
+    - Customer inquired about faster delivery options for a recent purchase.
+    - Customer inquires about delivery time and seeks expedited shipping.
+  - name: Delivery Location And Status Issues
+    description: Customers in this group are concerned because their order was lost, delivered incorrectly, or marked as delivered
+      when it was not.
+    cluster_ids:
+    - 18
+    size: 23
+    keywords:
+    - delivered
+    - missed
+    - delivery
+    - urgent
+    - they
+    - missing
+    examples:
+    - Customer's delivered order is missing, and they requested a replacement.
+    - Customer's delivered order is missing, and they requested a replacement.
+    - Order delivered to wrong address; customer seeks timely delivery.
+  - name: Delayed Order Status Inquiry
+    description: Customers in this group are seeking updates, timelines, or explanations regarding an order that has not arrived
+      on schedule.
+    cluster_ids:
+    - 20
+    size: 36
+    keywords:
+    - delayed
+    - delivery
+    - inquires
+    - shipping
+    - frustrated
+    - status
+    examples:
+    - Customer is frustrated about a delayed order shipment.
+    - Customer inquires about shipping delay for an approved order.
+    - Customer inquires about delayed order delivery and shipping cost.
+  - name: Missing Or Delayed Delivery
+    description: Customers in this group are concerned because their expected orders have not arrived or they cannot locate
+      their shipment.
+    cluster_ids:
+    - 21
+    size: 17
+    keywords:
+    - has
+    - track
+    - delivery
+    - expected
+    - waiting
+    - shipped
+    examples:
+    - Customer has not received order despite expected delivery date.
+    - Customer did not receive their delivered order and is dissatisfied.
+    - Customer has not received an express delivery order on time.
+- name: Product Quality & Returns
+  description: Customer issues related to receiving damaged, incorrect, or faulty items and the subsequent return/exchange
+    process.
+  sub_topics:
+  - name: Product Exchange And Repair
+    description: Customers in this group are seeking information or action regarding exchanging, repairing, or claiming warranty
+      for a purchased product.
+    cluster_ids:
+    - 19
+    size: 14
+    keywords:
+    - processor
+    - food
+    - exchange
+    - offer
+    - appliance
+    - replacement
+    examples:
+    - Customer seeks exchange options for a food processor purchased.
+    - Customer wants to exchange a food processor that is not working correctly.
+    - Customer received faulty food processor and requested a replacement.
+  - name: Defective Item Return Issues
+    description: Customers in this group are seeking to return faulty or damaged products and are concerned about the refund
+      process or return eligibility.
+    cluster_ids:
+    - 22
+    size: 17
+    keywords:
+    - return
+    - window
+    - smartwatch
+    - outside
+    - speaker
+    - refund
+    examples:
+    - Customer wants to return a faulty smartwatch and receive a refund.
+    - Customer wants to return a wristwatch for a refund.
+    - Customer wants to return a non-working wristwatch for a refund.
+  - name: Monitor Return And Replacement
+    description: Customers in this group are seeking resolution for issues with monitors, including defects, wrong items,
+      or delivery problems.
+    cluster_ids:
+    - 25
+    size: 14
+    keywords:
+    - monitor
+    - computer
+    - screen
+    - exchange
+    - install
+    - return
+    examples:
+    - Customer wants to return a faulty monitor and receive a replacement.
+    - Customer wants to return or exchange a defective computer monitor.
+    - Customer received wrong monitor and wants to return it for a refund.
+  - name: Defective Item Return Request
+    description: Customers are seeking a refund or replacement for a product that is faulty or damaged.
+    cluster_ids:
+    - 27
+    size: 18
+    keywords:
+    - return
+    - faulty
+    - refund
+    - laptop
+    - camera
+    - replacement
+    examples:
+    - Customer wants to return a faulty laptop for a refund.
+    - Customer wants to return a faulty laptop and receive a refund.
+    - Customer wants to return a faulty laptop for a replacement.
+  - name: Sizing and Quality Returns
+    description: Customers in this group are seeking returns or exchanges due to incorrect sizing, poor quality, or damage.
+    cluster_ids:
+    - 31
+    size: 34
+    keywords:
+    - size
+    - shirt
+    - because
+    - sweatshirt
+    - fit
+    - return
+    examples:
+    - Customer wants to return a shirt because it did not fit.
+    - Customer received wrong size shirt and requested replacement.
+    - Customer wants to return a shirt because the size is incorrect.
+  - name: Incorrect or Damaged Item Resolution
+    description: Customers in this group are seeking to resolve an issue where they received the wrong item or a damaged item
+      and need an exchange or replacement.
+    cluster_ids:
+    - 32
+    size: 38
+    keywords:
+    - exchange
+    - wrong
+    - requested
+    - damaged
+    - correct
+    - return
+    examples:
+    - Customer received wrong item and requested return and exchange.
+    - Customer received wrong item and needs replacement and refund.
+    - Customer received wrong item and wants to exchange it for a similar product.
+  - name: Defective Product Return Request
+    description: Customers are seeking a refund or replacement for appliances that are faulty or defective.
+    cluster_ids:
+    - 33
+    size: 27
+    keywords:
+    - return
+    - faulty
+    - refund
+    - air
+    - replacement
+    - vacuum
+    examples:
+    - Customer wants to return a faulty washing machine and receive a refund.
+    - Customer wants to return a faulty vacuum cleaner and receive a refund.
+    - Customer wants to return a faulty dishwasher and receive a refund.
+  - name: Defective Item Return & Refund
+    description: Customers in this group are seeking to return faulty or defective kitchen appliances and are inquiring about
+      the refund process or associated fees.
+    cluster_ids:
+    - 34
+    size: 23
+    keywords:
+    - maker
+    - return
+    - coffee
+    - chimney
+    - kitchen
+    - faulty
+    examples:
+    - Customer wants to return a faulty coffee maker and receive a refund.
+    - Customer wants to return a defective coffee maker for a refund.
+    - Customer wants to return a faulty sandwich maker for a refund.
+- name: Billing & Pricing Concerns
+  description: Disputes or inquiries related to the cost, invoicing, and financial aspects of a purchase.
+  sub_topics:
+  - name: Missing Invoice And Billing Issues
+    description: Customers in this group are seeking copies of missing invoices or reporting discrepancies like duplicate
+      charges.
+    cluster_ids:
+    - 9
+    size: 19
+    keywords:
+    - invoice
+    - invoices
+    - missing
+    - orders
+    - needs
+    - previous
+    examples:
+    - Customer requested missing invoice for a recent order.
+    - Customer requested a missing invoice for a received order.
+    - Customer needs invoices for previous orders which were not received.
+  - name: Pricing Discrepancy Inquiry
+    description: Customers are questioning or reporting inconsistencies in the listed or paid prices for specific products.
+    cluster_ids:
+    - 12
+    size: 34
+    keywords:
+    - price
+    - book
+    - discrepancies
+    - same
+    - title
+    - overcharged
+    examples:
+    - Customer inquired about price discrepancies for a specific product.
+    - Customer inquired about price discrepancies for the same book title.
+    - Customer questions price discrepancy for the same book title.
+- name: Warranty & Support Claims
+  description: Conversations focused on product guarantees, repairs, and related service requests.
+  sub_topics:
+  - name: Warranty Term Discrepancy
+    description: Customers are contacting support because the warranty terms listed on the website conflict with those on
+      their physical product or card.
+    cluster_ids:
+    - 5
+    size: 26
+    keywords:
+    - card
+    - warranty
+    - physical
+    - terms
+    - between
+    - website
+    examples:
+    - Customer reports warranty mismatch between website and physical card.
+    - Customer reports warranty mismatch between website and physical card.
+    - Customer reports warranty mismatch between website and physical card.
+  - name: Warranty Claim Initiation
+    description: Customers in this group are seeking guidance or assistance to start the process for a product warranty claim.
+    cluster_ids:
+    - 28
+    size: 27
+    keywords:
+    - claim
+    - warranty
+    - needs
+    - fan
+    - faulty
+    - ceiling
+    examples:
+    - Customer needs assistance with a warranty claim for a faulty dishwasher.
+    - Customer needs guidance on filing a warranty claim for a faulty fan.
+    - Customer needs instructions on how to claim warranty for a faulty replacement item.
+  - name: Product Warranty Information Request
+    description: Customers in this group are seeking details, terms, or registration instructions for their purchased products.
+    cluster_ids:
+    - 29
+    size: 20
+    keywords:
+    - details
+    - warranty
+    - purchased
+    - wall
+    - mount
+    - inquired
+    examples:
+    - Customer requested warranty details for a previously purchased smart watch.
+    - Customer inquired about order status and product warranty details.
+    - Customer needed clarification on warranty terms and a digital copy.
+  - name: Extended Warranty Purchase Inquiry
+    description: Customers are seeking information or assistance to purchase or sign up for an extended warranty.
+    cluster_ids:
+    - 30
+    size: 19
+    keywords:
+    - extended
+    - warranty
+    - start
+    - date
+    - sign
+    - purchased
+    examples:
+    - Customer inquires about warranty start date and seeks extended warranty options.
+    - Customer wants information on signing up for an extended warranty.
+    - Customer wants to sign up for an extended warranty for a purchased item.
+- name: Post-Transaction Resolution
+  description: Issues arising after the initial delivery, specifically concerning refunds and delivery location problems.
+  sub_topics:
+  - name: Address Change Request
+    description: Customers in this group are requesting modifications to the delivery or pickup location associated with an
+      existing order or account.
+    cluster_ids:
+    - 1
+    size: 22
+    keywords:
+    - address
+    - change
+    - add
+    - new
+    - delivery
+    - existing
+    examples:
+    - Customer needs to change the delivery address for an existing order.
+    - Customer needs to change the delivery address for an existing order.
+    - Customer wants to change the delivery address for a shipped order.
+  - name: Delayed Refund Status Inquiry
+    description: Customers are seeking updates on the status of refunds for items they have already returned.
+    cluster_ids:
+    - 23
+    size: 37
+    keywords:
+    - refund
+    - returned
+    - delayed
+    - inquires
+    - following
+    - status
+    examples:
+    - Customer inquires about delayed refund status for a returned item.
+    - Customer inquires about the status of a returned item refund.
+    - Customer inquired about the status of a returned item refund.
+  - name: Product Installation & Ordering
+    description: Customers in this group are seeking guidance on how to install purchased items or how to complete the ordering
+      process.
+    cluster_ids:
+    - 26
+    size: 20
+    keywords:
+    - installation
+    - seeks
+    - guidance
+    - purchased
+    - professional
+    - impact
+    examples:
+    - Customer asks for help with the installation process of a sweatshirt.
+    - Customer asks about warranty when installation is done by company.
+    - Customer asks about installation responsibility for ordered shoes.
+- name: Loyalty Program Management
+  description: Inquiries specifically about the company's loyalty rewards system.
+  sub_topics:
+  - name: Loyalty Points Program Inquiry
+    description: Customers in this group are seeking information on how to earn, track, and redeem loyalty points.
+    cluster_ids:
+    - 0
+    size: 14
+    keywords:
+    - loyalty
+    - points
+    - earned
+    - redeem
+    - program
+    - purchase
+    examples:
+    - Customer asks about earning and redeeming loyalty points for a purchase.
+    - Customer asks about earning and redeeming loyalty points for a purchase.
+    - Customer asks how to redeem and earn loyalty points for a purchase.
+- name: Other / Unassigned
+  description: review manually
+  sub_topics:
+  - name: Faulty Appliance Return Request
+    description: Customers are seeking refunds or replacements for defective kitchen appliances.
+    cluster_ids:
+    - 24
+    size: 24
+    keywords:
+    - electric
+    - kettle
+    - cooker
+    - faulty
+    - return
+    - cooktop
+    examples:
+    - Customer wants to return a faulty electric kettle for a refund.
+    - Customer wants a refund for a faulty electric cooker.
+    - Customer wants to return a faulty cooktop and receive a replacement.
+_discovery:
+  n_clusters: 35
+  noise_share: 0.182

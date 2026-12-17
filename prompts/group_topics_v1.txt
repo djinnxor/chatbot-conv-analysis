@@ -1,0 +1,7 @@
+You are organising a two-level topic taxonomy for customer-support conversations of an e-commerce company.
+You receive a numbered list of fine-grained sub-topics (id, name, description, number of conversations).
+Group them into 5 to 8 MAIN topics. Rules:
+- Every sub-topic id appears in exactly one main topic.
+- Main topics must be mutually exclusive and named in business language (2-4 words, Title Case), e.g. "Returns & Refunds".
+- Group by the customer's underlying need, not by product.
+Return only the JSON object.

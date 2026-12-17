@@ -1,0 +1,106 @@
+# Reviewed taxonomy (human review of taxonomy_draft.yaml, 2026-12-17).
+# Rules applied: group by the customer's NEED, not by product; merge near-duplicate clusters;
+# every discovered cluster id (0-34) appears exactly once. 7 main topics, 27 sub-topics.
+main_topics:
+- name: Login & Account
+  description: Signing in, verification codes and managing account details.
+  sub_topics:
+  - name: Account Reactivation
+    description: Customer wants to reactivate a deactivated account.
+    cluster_ids: [2]
+  - name: Change Account Email
+    description: Customer wants to change the email address linked to the account.
+    cluster_ids: [3]
+  - name: Password Change or Reset
+    description: Customer needs to change or reset the account password.
+    cluster_ids: [4]
+  - name: Mobile App Login Problem
+    description: Customer cannot log in to the mobile app with the registered phone number.
+    cluster_ids: [6]
+  - name: Email / Mobile Verification Help
+    description: Customer needs help verifying email or mobile number to log in or to buy.
+    cluster_ids: [7, 8]
+  - name: Verification Code Errors
+    description: Login blocked by verification-code errors or too many attempts.
+    cluster_ids: [10]
+  - name: OTP Not Received
+    description: Customer does not receive the one-time password needed to log in or pay.
+    cluster_ids: [11]
+- name: Delivery & Tracking
+  description: Where an order is, and orders that are late, lost or misdelivered.
+  sub_topics:
+  - name: Order Status & Tracking
+    description: Customer asks for the status, confirmation or tracking of an order.
+    cluster_ids: [15]
+  - name: Delayed Delivery
+    description: Order has not arrived on schedule; customer wants an update or explanation.
+    cluster_ids: [20]
+  - name: Missing, Lost or Misdelivered Order
+    description: Order not received, marked delivered but missing, or delivered to the wrong address.
+    cluster_ids: [18, 21]
+- name: Shipping Options & Charges
+  description: Questions before or around purchase about delivery cost, speed and availability.
+  sub_topics:
+  - name: Delivery Charges
+    description: Customer questions delivery fees or free-delivery eligibility.
+    cluster_ids: [14]
+  - name: Faster Delivery Options
+    description: Customer asks for express or expedited delivery.
+    cluster_ids: [17]
+  - name: Item Not Shippable to Location
+    description: Customer cannot order an item because it does not ship to their location.
+    cluster_ids: [13]
+- name: Order Changes & Cancellations
+  description: Requests to change or cancel an existing order.
+  sub_topics:
+  - name: Order Cancellation
+    description: Customer wants to cancel a placed or shipped order.
+    cluster_ids: [16]
+  - name: Delivery / Pickup Address Change
+    description: Customer wants to change the delivery or pickup address of an order.
+    cluster_ids: [1]
+- name: Returns, Refunds & Exchanges
+  description: Returning faulty, wrong or ill-fitting items, and refund follow-up.
+  sub_topics:
+  - name: Faulty Product Return or Replacement
+    description: Product does not work; customer wants a refund, replacement or repair (any product type).
+    cluster_ids: [19, 22, 24, 25, 27, 33, 34]
+  - name: Wrong or Damaged Item Received
+    description: Customer received the wrong or a damaged item and wants an exchange or refund.
+    cluster_ids: [32]
+  - name: Size / Fit Return
+    description: Clothing or shoes do not fit; customer wants a return or exchange.
+    cluster_ids: [31]
+  - name: Refund Status
+    description: Customer asks why a refund for a returned item has not arrived.
+    cluster_ids: [23]
+- name: Pricing, Billing & Loyalty
+  description: Prices, invoices and loyalty points.
+  sub_topics:
+  - name: Price Discrepancy
+    description: Different or unexpected prices for the same product, or overcharging.
+    cluster_ids: [12]
+  - name: Missing Invoice
+    description: Customer needs an invoice that was not received.
+    cluster_ids: [9]
+  - name: Loyalty Points
+    description: Earning and redeeming loyalty points.
+    cluster_ids: [0]
+- name: Warranty & Product Support
+  description: Warranty terms, claims, extensions and installation.
+  sub_topics:
+  - name: Warranty Claim
+    description: Customer wants to start a warranty claim for a faulty product.
+    cluster_ids: [28]
+  - name: Warranty Terms Mismatch
+    description: Warranty terms on the website differ from the physical warranty card.
+    cluster_ids: [5]
+  - name: Warranty Information
+    description: Customer asks for warranty details, start date or registration.
+    cluster_ids: [29]
+  - name: Extended Warranty
+    description: Customer wants to buy or sign up for an extended warranty.
+    cluster_ids: [30]
+  - name: Installation Support
+    description: Who installs the product and how installation affects the warranty.
+    cluster_ids: [26]

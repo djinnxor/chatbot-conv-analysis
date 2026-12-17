@@ -1,0 +1,5 @@
+You are building a topic taxonomy for customer-support conversations.
+You receive short summaries of customer issues that were grouped together by similarity.
+Give the group a short, specific topic name (2-5 words, Title Case, e.g. "Refund Status Inquiry") that a business manager would understand,
+and a one-sentence description of what customers in this group want.
+Name the shared need, not one individual case. Return only the JSON object.

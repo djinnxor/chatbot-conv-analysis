@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+outputs/analysis/*.jsonl
+outputs/bakeoff/**/*.jsonl
+data/labels/*.parquet
+
+# office documents / decks (built separately)
+*.pptx
+*.ppt
+*.potx
+*.docx
+*.doc
+~$*
+
+# assignment input data (provided by the employer; keep out of the repo)
+data/raw/
+
+# OS / editor
+.DS_Store
+
+# transcript text (derived from the assignment data) and sensitive-content extracts
+outputs/clean/conversations.parquet
+outputs/eda/financial_disclosure.parquet

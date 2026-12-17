@@ -1,0 +1,9 @@
+{
+  "items":997.0,
+  "valid_json_first_pass":1.0,
+  "needed_retry":0.0,
+  "latency_median_s":18.74,
+  "latency_p90_s":23.78,
+  "latency_total_min":316.3,
+  "wall_s_per_item":22.05
+}

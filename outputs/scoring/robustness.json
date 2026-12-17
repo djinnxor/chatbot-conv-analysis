@@ -1,0 +1,74 @@
+{
+  "weight_sensitivity": {
+    "equal": {
+      "spearman_vs_base": 0.972,
+      "top100_overlap": 0.94,
+      "bottom100_overlap": 0.85
+    },
+    "quality_heavy": {
+      "spearman_vs_base": 0.98,
+      "top100_overlap": 0.87,
+      "bottom100_overlap": 0.87
+    },
+    "outcome_heavy": {
+      "spearman_vs_base": 0.994,
+      "top100_overlap": 0.95,
+      "bottom100_overlap": 0.91
+    },
+    "efficiency_heavy": {
+      "spearman_vs_base": 0.932,
+      "top100_overlap": 0.92,
+      "bottom100_overlap": 0.77
+    }
+  },
+  "cross_checks": {
+    "escalation_llm_vs_rule_kappa": 0.534,
+    "escalation_llm_rate": 0.183,
+    "handoff_rule_rate": 0.075,
+    "effort_llm_vs_turns_spearman": 0.575,
+    "effort_llm_vs_holds_spearman": 0.322,
+    "quality_vs_outcome_spearman": 0.865,
+    "rubric_score_distribution": {
+      "score_resolution": {
+        "1": 10,
+        "2": 50,
+        "3": 399,
+        "4": 40,
+        "5": 498
+      },
+      "score_accuracy": {
+        "3": 5,
+        "4": 175,
+        "5": 817
+      },
+      "score_empathy": {
+        "2": 4,
+        "3": 272,
+        "4": 720,
+        "5": 1
+      },
+      "score_clarity": {
+        "2": 8,
+        "3": 57,
+        "4": 320,
+        "5": 612
+      }
+    }
+  },
+  "band_distribution": {
+    "Excellent": 443,
+    "Good": 355,
+    "Needs attention": 152,
+    "Poor": 47
+  },
+  "composite_summary": {
+    "count": 997.0,
+    "mean": 75.64,
+    "std": 13.71,
+    "min": 18.75,
+    "25%": 67.46,
+    "50%": 77.59,
+    "75%": 86.69,
+    "max": 95.31
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "rows_raw": 1000,
+  "removed": [
+    {
+      "row_id": 196,
+      "reason": "truncated_fragment",
+      "text": "Agent: You're welcome, Jane. Have a great day!"
+    },
+    {
+      "row_id": 296,
+      "reason": "truncated_fragment",
+      "text": "Agent: You're welcome, Jane. Have a great day!"
+    },
+    {
+      "row_id": 771,
+      "reason": "truncated_fragment",
+      "text": "Agent: You're welcome, Jane. Have a great day!"
+    }
+  ],
+  "rows_clean": 997,
+  "pii_masked_counts": {
+    "NAME": 1288,
+    "PHONE": 133,
+    "EMAIL": 386,
+    "ORDER_ID": 606,
+    "ACCOUNT_NO": 23,
+    "NUMBER": 33,
+    "CARD": 3
+  },
+  "unparsed_lines_total": 0,
+  "speaker_labels": {
+    "Agent": 8916,
+    "Customer": 8115,
+    "Supervisor": 165,
+    "Senior Agent": 62,
+    "Specialist": 53,
+    "Returns and Exchanges team": 53,
+    "Junior Agent": 20,
+    "Shipping Team Agent": 17,
+    "Senior Team Member": 16,
+    "Manager": 15,
+    "Technical Team": 12,
+    "Returns and Refunds team": 8,
+    "Billing Team Agent": 8,
+    "Shipping Agent": 8,
+    "Carrier Service Team": 8,
+    "Logistics Agent": 7,
+    "Senior Executive": 7,
+    "Finance Team Agent": 7,
+    "Technical Support": 7,
+    "Warranty Claims Department": 7,
+    "Billing Agent": 7,
+    "Senior Technical Support": 6,
+    "Installation Team": 6,
+    "Store Locator Agent": 6,
+    "Exchange Team": 6,
+    "Reactivation Team": 6,
+    "Senior Agent John": 6,
+    "Verification Agent": 5,
+    "Customer Support": 5,
+    "Returns and Refunds agent": 5,
+    "Experienced Agent": 4,
+    "Returns Team": 4,
+    "Shipping Department Agent": 1
+  },
+  "top_events": {
+    "after a few minutes": 84,
+    "customer is put on hold for a few minutes": 75,
+    "agent puts the customer on hold for a few minutes": 68,
+    "customer is put on hold": 58,
+    "customer is put on hold for a minute": 58,
+    "after a brief hold": 35,
+    "customer is put on hold for a minute.": 33,
+    "customer is put on hold for a few minutes.": 31,
+    "agent puts the customer on hold to check the order details": 25,
+    "agent puts the customer on hold to check the account details": 16,
+    "agent puts the customer on hold briefly to look up the information": 16,
+    "agent puts the customer on hold for a minute": 14,
+    "customer on hold for 2 minutes": 12,
+    "agent puts the customer on hold briefly to investigate the issue": 9,
+    "customer is on hold for a minute.": 9,
+    "agent puts the customer on hold briefly to check the issue": 9,
+    "agent transfers the call to the supervisor": 8,
+    "puts the customer on hold for a few minutes": 8,
+    "customer on hold for a few minutes": 8,
+    "agent puts the customer on hold for two minutes": 7,
+    "after a few seconds": 6,
+    "agent puts the customer on hold for three minutes": 6,
+    "customer is on hold for a few minutes": 6,
+    "agent transfers the call to the returns and exchanges team": 5,
+    "customer on hold for a minute": 5
+  },
+  "missing_fields": {
+    "conversation_id": "absent - created from row order (conv_id)",
+    "user_id": "absent - cannot measure repeat contacts",
+    "timestamp": "absent - response time cannot be computed; hold/wait signals used as proxy"
+  }
+}

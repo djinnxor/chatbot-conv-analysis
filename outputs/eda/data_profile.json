@@ -1,0 +1,147 @@
+{
+  "synthetic_evidence": {
+    "unique_emails": 89,
+    "email_mentions": 386,
+    "top_emails": [
+      [
+        "johndoe@email.com",
+        52
+      ],
+      [
+        "john.doe@email.com",
+        50
+      ],
+      [
+        "johnsmith@email.com",
+        23
+      ]
+    ],
+    "unique_order_ids": 28,
+    "order_mentions": 412,
+    "top_order_ids": [
+      [
+        "BB123456",
+        104
+      ],
+      [
+        "BB123456789",
+        103
+      ],
+      [
+        "BB987654321",
+        89
+      ]
+    ],
+    "unique_intro_names": 34,
+    "top_names": [
+      [
+        "Sarah",
+        392
+      ],
+      [
+        "John",
+        282
+      ],
+      [
+        "Alex",
+        141
+      ],
+      [
+        "Jane",
+        112
+      ],
+      [
+        "Rachel",
+        92
+      ]
+    ]
+  },
+  "template_phrase_share": {
+    "“Is there anything else…”": 0.94,
+    "“Thank you for calling/contacting BrownBox”": 0.904,
+    "“Have a great/nice day”": 0.892,
+    "“Sorry to hear…”": 0.711,
+    "“Let me check…”": 0.634
+  },
+  "last_speaker": {
+    "Agent": 0.9,
+    "Customer": 0.029,
+    "Supervisor": 0.023
+  },
+  "near_duplicates": {
+    "pairs_cosine_gt_0.9": 0,
+    "median_max_similarity": 0.333
+  },
+  "customer_lexicon_share": {
+    "frustration words": 0.178,
+    "disappointment words": 0.133,
+    "urgency words": 0.144,
+    "positive / polite words": 0.289
+  },
+  "words_per_turn_median": {
+    "customer": 12.1,
+    "staff": 25.6
+  },
+  "financial_disclosure": {
+    "card_number": 3,
+    "card_expiry_or_cvv": 3,
+    "bank_account_number": 7
+  },
+  "financial_disclosure_ids": {
+    "card_number": [
+      "C0518",
+      "C0542",
+      "C0822"
+    ],
+    "card_expiry_or_cvv": [
+      "C0518",
+      "C0542",
+      "C0822"
+    ],
+    "bank_account_number": [
+      "C0069",
+      "C0204",
+      "C0253",
+      "C0414",
+      "C0736",
+      "C0799",
+      "C0982"
+    ]
+  },
+  "label_distribution": {
+    "customer_sentiment": {
+      "neutral": 552,
+      "negative": 315,
+      "frustrated": 103,
+      "positive": 27
+    },
+    "issue_area": {
+      "Cancellations and returns": 286,
+      "Order": 267,
+      "Login and Account": 151,
+      "Shopping": 116,
+      "Warranty": 105,
+      "Shipping": 72
+    },
+    "issue_complexity": {
+      "less": 485,
+      "medium": 426,
+      "high": 86
+    },
+    "agent_experience_level": {
+      "junior": 506,
+      "experienced": 347,
+      "inexperienced": 144
+    },
+    "product_category": {
+      "Appliances": 464,
+      "Electronics": 303,
+      "Men/Women/Kids": 230
+    }
+  },
+  "label_granularity": {
+    "issue_category": 40,
+    "issue_sub_category": 109,
+    "median_conv_per_sub_category": 9.0
+  }
+}

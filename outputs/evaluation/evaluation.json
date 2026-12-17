@@ -1,0 +1,119 @@
+{
+  "n_test": 938,
+  "model": "gemma4:e4b",
+  "prompt_version": "v1",
+  "sentiment_sentiment_overall": {
+    "n": 938,
+    "accuracy": 0.5757,
+    "macro_f1": 0.3855,
+    "weighted_f1": 0.5945,
+    "cohen_kappa": 0.3098,
+    "per_class_f1": {
+      "frustrated": 0.092,
+      "negative": 0.569,
+      "neutral": 0.722,
+      "positive": 0.158
+    },
+    "macro_f1_ci95": [
+      0.356,
+      0.416
+    ]
+  },
+  "sentiment_sentiment_start": {
+    "n": 938,
+    "accuracy": 0.6663,
+    "macro_f1": 0.4063,
+    "weighted_f1": 0.6572,
+    "cohen_kappa": 0.418,
+    "per_class_f1": {
+      "frustrated": 0.235,
+      "negative": 0.58,
+      "neutral": 0.81,
+      "positive": 0.0
+    },
+    "macro_f1_ci95": [
+      0.378,
+      0.435
+    ]
+  },
+  "sentiment_sentiment_end": {
+    "n": 938,
+    "accuracy": 0.0789,
+    "macro_f1": 0.0713,
+    "weighted_f1": 0.09,
+    "cohen_kappa": -0.0509,
+    "per_class_f1": {
+      "frustrated": 0.017,
+      "negative": 0.114,
+      "neutral": 0.091,
+      "positive": 0.063
+    },
+    "macro_f1_ci95": [
+      0.055,
+      0.089
+    ]
+  },
+  "label_distribution": {
+    "neutral": 0.555,
+    "negative": 0.316,
+    "frustrated": 0.103,
+    "positive": 0.026
+  },
+  "majority_baseline_macro_f1": 0.1785,
+  "issue_area": {
+    "n": 938,
+    "accuracy": 0.5938,
+    "macro_f1": 0.5903,
+    "weighted_f1": 0.5937,
+    "cohen_kappa": 0.5041,
+    "per_class_f1": {
+      "Cancellations and returns": 0.76,
+      "Login and Account": 0.855,
+      "Order": 0.311,
+      "Shipping": 0.373,
+      "Shopping": 0.457,
+      "Warranty": 0.786
+    },
+    "macro_f1_ci95": [
+      0.56,
+      0.622
+    ]
+  },
+  "taxonomy_alignment": {
+    "main_vs_area_nmi": 0.535,
+    "main_vs_area_ari": 0.488,
+    "sub_vs_category_nmi": 0.631,
+    "n_main": 7,
+    "n_sub": 27
+  },
+  "construct_validity": {
+    "agent_experience_level": {
+      "mean_composite": {
+        "experienced": 77.5,
+        "inexperienced": 72.3,
+        "junior": 75.3
+      },
+      "mean_quality": {
+        "experienced": 82.9,
+        "inexperienced": 78.6,
+        "junior": 81.4
+      },
+      "spearman_composite": 0.124,
+      "kruskal_p": 0.000382
+    },
+    "issue_complexity": {
+      "mean_composite": {
+        "high": 72.0,
+        "less": 76.9,
+        "medium": 75.0
+      },
+      "mean_quality": {
+        "high": 78.9,
+        "less": 82.2,
+        "medium": 81.3
+      },
+      "spearman_composite": -0.113,
+      "kruskal_p": 0.001
+    }
+  }
+}

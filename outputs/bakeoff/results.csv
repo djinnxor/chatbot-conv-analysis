@@ -1,0 +1,5 @@
+model,prompt,n,sent_overall_f1,sent_overall_f1_ci,sent_overall_kappa,sent_start_f1,area_f1,area_f1_ci,area_acc,area_kappa,valid_json_first_pass,latency_median_s,latency_p90_s,wall_s_per_conv,est_full_run_h,licence,per_class_sentiment_f1
+qwen3.5:4b,v1,59,0.257,"(0.181, 0.33)",0.1865,0.4661,0.5862,"(0.437, 0.712)",0.6271,0.542,1.0,17.52,23.79,4.32,1.2,Apache-2.0 (commercial OK),"{'frustrated': 0.0, 'negative': 0.703, 'neutral': 0.171, 'positive': 0.154}"
+gemma4:e4b,v1,59,0.3805,"(0.266, 0.475)",0.2895,0.3302,0.6139,"(0.485, 0.725)",0.6271,0.5457,1.0,15.21,19.87,3.66,1.01,"Gemma Terms of Use (commercial OK, use policy)","{'frustrated': 0.0, 'negative': 0.611, 'neutral': 0.644, 'positive': 0.267}"
+qwen3.5:9b,v1,59,0.477,"(0.367, 0.574)",0.5047,0.2693,0.6486,"(0.512, 0.754)",0.661,0.5849,1.0,32.8,42.99,7.85,2.17,Apache-2.0 (commercial OK),"{'frustrated': 0.0, 'negative': 0.821, 'neutral': 0.754, 'positive': 0.333}"
+gemma4:e4b,v2,59,0.3446,"(0.247, 0.436)",0.2159,0.3091,0.5708,"(0.438, 0.687)",0.5932,0.5078,1.0,15.49,25.42,3.9,1.08,"Gemma Terms of Use (commercial OK, use policy)","{'frustrated': 0.0, 'negative': 0.667, 'neutral': 0.462, 'positive': 0.25}"
